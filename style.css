@@ -1,0 +1,192 @@
+* {
+box-sizing: border-box;
+}
+
+body {
+background-color: gray;
+font-family: system-ui, sans-serif;
+margin: 0;
+}
+
+nav {
+background-color: white;
+padding: 8px 16px;
+/* STEP 1: Nav - Make nav a flex container */
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+p {
+margin: 0;
+}
+
+section {
+height: 460px;
+background-color: black;
+color: white;
+padding: 24px 72px;
+/* STEP 2: Hero - Center items vertically and horizontally */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+gap: 24px;
+}
+
+h1,
+h2 {
+text-align: center;
+}
+
+h1 {
+margin-top: 0;
+font-size: 32px;
+}
+
+h2 {
+font-size: 16px;
+margin-bottom: 0;
+}
+
+input {
+height: 58px;
+width: 80%;
+max-width: 600px;
+border-radius: 29px;
+border: 0px;
+padding: 0 24px;
+}
+
+main {
+background-color: white;
+padding: 32px 72px;
+/* STEP 4: Main - Create card layout with wrapping */
+display: flex;
+flex-wrap: wrap;
+gap: 24px;
+justify-content: center;
+}
+
+nav button {
+background-color: #ea4c89;
+border-radius: 8px;
+padding: 10px 16px;
+border: 0;
+color: #ffffff;
+font-weight: 500;
+}
+
+.img-placeholder {
+width: 355px;
+height: 270px;
+background-color: gray;
+border-radius: 8px;
+}
+
+.card-footer {
+font-size: 14px;
+/* STEP 4: Card footer - Space items horizontally */
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+.card-footer * {
+margin-top: 8px;
+}
+
+#subnav {
+padding: 32px 72px 0;
+background-color: white;
+/* STEP 3: Subnav - Space buttons on opposite sides */
+display: flex;
+justify-content: space-between;
+}
+
+#subnav button {
+border-radius: 8px;
+padding: 10px 16px;
+border: 1px solid black;
+background-color: white;
+}
+
+#trending p {
+background-color: white;
+color: black;
+border-radius: 50px;
+padding: 6px 15px;
+}
+
+/* Additional styles needed for the lab */
+
+/* STEP 1: Destinations and Actions - Make them flex containers */
+#destinations {
+display: flex;
+gap: 24px;
+align-items: center;
+}
+
+#actions {
+display: flex;
+gap: 16px;
+align-items: center;
+}
+
+/* STEP 2: Headers - Make it a flex container for vertical centering */
+#headers {
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 8px;
+}
+
+/* STEP 2: Trending - Make it a flex container */
+#trending {
+display: flex;
+gap: 12px;
+align-items: center;
+}
+
+/* STEP 4: Card styling */
+.card {
+width: 355px;
+background-color: white;
+border-radius: 8px;
+overflow: hidden;
+box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Responsive adjustments */
+@media (max-width: 1200px) {
+.card {
+width: 300px;
+}
+
+.img-placeholder {
+width: 300px;
+}
+}
+
+@media (max-width: 768px) {
+#destinations {
+gap: 12px;
+flex-wrap: wrap;
+}
+
+#actions {
+gap: 12px;
+}
+
+section {
+padding: 24px;
+}
+
+main {
+padding: 24px;
+}
+
+#subnav {
+padding: 24px 24px 0;
+}
+}
